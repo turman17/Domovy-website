@@ -1,0 +1,9 @@
+# Domovy
+
+> Domovy is a free, open-source (GPL-3.0) native macOS app and `domo` CLI for macOS 14 or later that tidies up after AI coding agents. It lists every agent session on the Mac in one table (title, agent, project, last active, size, status), archives cold sessions with APFS transparent compression so agents can still resume them, deletes sessions together with their companion files and index entries, warns before agents delete history on their own, scans transcripts for secrets locally, shows per-agent disk use with each category marked safe to remove, removable with consequences, or keep, and lists agent processes and orphaned MCP servers. Every change is a plan shown first; files go to the Trash or Domovy's quarantine with undo; live sessions are never touched. It makes no network connections and has no telemetry. `domo install` registers Domovy's MCP server and the `domovy` skill with Claude Code, Codex, Gemini CLI and other agents; agents can list and plan, and a change runs only with the token of a plan the user saw. Verified agents: Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity CLI, OpenCode, Cursor, Zed, VS Code chat, Gemini Code Assist, Herdr, Ollama, Hugging Face; more are experimental. It is not notarized by Apple. The current version is 1.0.0, released on 27 November 2026. Install with Homebrew (`brew install --cask turman17/tap/domovy`, then `xattr -dr com.apple.quarantine /Applications/Domovy.app`) or download the zip from GitHub Releases.
+
+- [Home](https://turman17.github.io/Domovy-website/): what it does, supported agents, safety promises, connecting agents, privacy, FAQ and download
+- [Source code](https://github.com/turman17/Domovy)
+- [Releases](https://github.com/turman17/Domovy/releases)
+- [Changelog](https://github.com/turman17/Domovy/blob/main/CHANGELOG.md)
+- [Author: turman17](https://github.com/turman17)

@@ -1,0 +1,15 @@
+{
+  "name": "Domovy",
+  "short_name": "Domovy",
+  "description": "A free, open-source macOS app and CLI that tidies up after AI coding agents: sessions, disk and processes.",
+  "start_url": "/Domovy-website/",
+  "scope": "/Domovy-website/",
+  "display": "browser",
+  "background_color": "#f6f6fa",
+  "theme_color": "#3f45b8",
+  "icons": [
+    { "src": "/Domovy-website/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/Domovy-website/assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/Domovy-website/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
