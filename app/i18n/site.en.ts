@@ -36,7 +36,7 @@ export const SITE_EN: SiteCopy = {
     heroNote: 'Version {version} · macOS 14 or later · GPL-3.0',
     heroInstallLabel: 'Or with Homebrew',
     heroXattrWhy:
-      '**Why the xattr line?** Domovy is open source but not notarized by Apple, so Gatekeeper blocks the first launch. Clearing the quarantine flag once fixes that. You can also approve it under System Settings → Privacy & Security → Open Anyway.',
+      '**Why these lines?** Recent Homebrew loads casks from other taps only after you trust the tap once (`brew trust`; older versions skip it). Domovy is open source but not notarized by Apple, so Gatekeeper blocks the first launch; clearing the quarantine flag once fixes that, or approve it under System Settings → Privacy & Security → Open Anyway.',
     heroShotAlt:
       'The Domovy Sessions window: a sidebar with Sessions, Disk, Processes and a list of agents; a table of sessions with agent, project, last active, size and status; retention notices for Claude Code and Gemini CLI above it; and a transcript preview on the right.',
     heroShotCaption: 'Sessions: every agent in one table, with a transcript preview. Sample data.',

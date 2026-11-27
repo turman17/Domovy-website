@@ -7,7 +7,7 @@ import { APP_VERSION, BASE_PATH, RELEASE_DATE, RELEASES_URL, REPO_URL, fillVersi
 const SHOT = `${BASE_PATH}/assets/screenshots`;
 
 // Shown verbatim: these are commands, not prose
-const BREW_CMD = ['brew install --cask turman17/tap/domovy', 'xattr -dr com.apple.quarantine /Applications/Domovy.app'].join('\n');
+const BREW_CMD = ['brew trust turman17/tap', 'brew install --cask turman17/tap/domovy', 'xattr -dr com.apple.quarantine /Applications/Domovy.app'].join('\n');
 const CONNECT_CMD = [
   'domo install           # pick agents to connect',
   'domo connect --all --dry-run',
